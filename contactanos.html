@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <title>Contactanos</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="./Contactanos/css/contactanos.css">
+
+    <!-- Iconos de Font Awesome (dos versiones cargadas, podrías dejar solo una para optimizar) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+     <!-- Encabezado principal con logo, menú de navegación y botón de login -->
+    <div>
+        <nav class="menu">
+            <div class="logo">
+                <img src="./Contactanos/img/logo.png" alt="">
+            </div>
+
+            <ul class="nav-items" id="nav-items">
+                <li class="list-items">
+                    <a href="./index.html">Inicio</a>
+                    <ul class="submenu">
+                        <li><a href="./index.html.#proximo-evento">Próximo Evento</a></li>
+                        <li><a href="./index.html.#ubicacion">Ubicación</a></li>
+                    </ul>
+                </li>
+                <li class="list-items"><a href="./reservass.html">Reservas</a></li> 
+                <li class="list-items"><a href="./servicios.html">Servicios</a></li>
+                <li class="list-items"><a href="./index.html#quienes">Quienes Somos</a></li>
+                <li class="list-items"><a href="#">Contáctanos</a></li>
+            </ul>
+            <button id="login"><i class="fa-regular fa-circle-user"></i><a href="./inicio-sesionn.html">Iniciar Sesión</a></button>
+        </nav>
+    </div>
+
+    <!-- ================== CONTENIDO PRINCIPAL ================== -->
+    <main>
+        <div class="container">
+            
+            <!-- Formulario de contacto -->
+            <form action="">
+                <fieldset>
+                    <legend>CONTACTANOS</legend>
+
+                    <label><b>Nombre Completo</b></label>
+                    <input type="text">  
+
+                    <label><b>Correo</b></label>
+                    <input type="email"> 
+
+                    <label><b>Número de Teléfono</b></label>
+                    <input type="tel">  
+
+                    <label for="mensaje"><b>Mensaje</b></label>
+                    <textarea id="mensaje"></textarea> 
+
+                    <button class="enviar">Enviar</button>
+                </fieldset>
+            </form>
+
+            <!-- Información de contacto y ubicación -->
+            <div class="texto">
+                <form action="" class="texto-1">
+                    <h1>SILOÉ</h1>
+                    <p>Información general</p>
+                    <p>Número de contacto:</p>
+                    <a href="">+57 3105984122</a> 
+                    <p>Dirección:</p>
+                    <p>Cra. 35 #7-33, El Poblado, Medellín - Antioquia</p>
+
+                    <!-- Mapa incrustado de Google Maps -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.418498435372!2d-75.56837012635235!3d6.208402026747579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429a96fcffe55%3A0x61f5f6024f48d1d8!2sProvenza!5e0!3m2!1ses-419!2sco!4v1754354235491!5m2!1ses-419!2sco" 
+                            width="600" height="450" style="border:0;" allowfullscreen="" 
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </form>
+            </div>
+        </div>
+    </main>
+  
+    <!-- ================== PIE DE PÁGINA ================== -->
+    <footer>
+        <!-- Logo en el pie -->
+        <div>
+            <img src="./Contactanos/img/logo.png" alt="Logo Pie" class="img-footer">
+        </div>
+
+        <!-- Redes sociales -->
+        <ul>
+            <li>
+                <a href=""><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </li>
+            <li>
+                <a href=""><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            </li>
+        </ul>
+    </footer> 
+
+</body>
+</html>

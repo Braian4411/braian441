@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+    <link rel="stylesheet" href="./inicio-sesion/css/inicio-sesion.css">
+</head>
+<body>
+    <div class="container">
+        <img src="./inicio-sesion/img/logo1.png" alt="logo siloe" class="logo">
+
+        <form class="formulario">
+            <input type="text" placeholder="Usuario" required>
+            <input type="password" placeholder="Contraseña">
+            
+            <label for="modal-toggle" class="forgot-password">¿Olvidaste la contraseña?</label>
+
+            <div class="botones-container">
+                <button type="submit" class="login">Iniciar sesión</button>
+                <button class="registrarse"><a href="./registrarse.html">Registrarse</a>
+                </button>
+            </div>
+        </form>
+    </div>
+    
+    <input type="checkbox" id="modal-toggle" class="modal-toggle">
+
+    <div class="modal-overlay">
+        <div class="modal">
+            <label for="modal-toggle" class="modal-close">&times;</label>
+            <h2>Restablecer Contraseña</h2>
+            <p>Ingresa tu correo electrónico para restablecer su contraseña.</p>
+            <form>
+                <input type="email" placeholder="Correo electrónico" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
